@@ -1,5 +1,5 @@
 <strong> React JS 강의 </strong> </br>
-[09.30] </br>
+<br> [09.30] </br>
 (1) class name 자바 스크립트로 객체 생성 </br>
 (2) 사이트 연결할때는 <href>로 연결시켜준다. </br> 
 ex) <a href={naver.url}>(naver.name)</a> </br>
