@@ -10,7 +10,7 @@ ex) <a href={naver.url}>(naver.name)</a><br/>
 (7) 버튼 만들때는 <br/>
 ex) <button> ooo </button> <br/>
 (8) 버튼 눌렀을때 아무 반응이 없으면 onClick 안에 console. 해서 만들어준다. <br/>
-
+(9) 다이나믹한 url을 쓰기 위해서는 클론을 붙어줘야 한다. <br/>
 
 
 <HR>
