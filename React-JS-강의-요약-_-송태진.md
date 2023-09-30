@@ -8,7 +8,7 @@ ex) <a href={naver.url}>(naver.name)</a><br/>
 (5) js는 하나의 태그만 만들수 있기 때문에 div태그로 묶어줘야 한다. <br/>
 (6) index.css는 모든걸 아우르는 것 <br/>
 (7) 버튼 만들때는 <br/>
-ex) <button></button> <br/>
+ex) <button> ooo </button> <br/>
 (8) 버튼 눌렀을때 아무 반응이 없으면 onClick 안에 console. 해서 만들어준다. <br/>
 
 
