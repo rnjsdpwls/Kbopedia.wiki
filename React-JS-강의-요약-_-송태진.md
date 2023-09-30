@@ -9,5 +9,9 @@ ex) <a href={naver.url}>(naver.name)</a><br/>
 (6) index.css는 모든걸 아우르는 것 <br/>
 (7) 버튼 만들때는 <br/>
 ex) <button></button> <br/>
+(8) 버튼 눌렀을때 아무 반응이 없으면 onClick 안에 console. 해서 만들어준다. <br/>
+
+
+
 <HR>
 [10.01]
