@@ -10,3 +10,6 @@
 
 react-router-dom 패키지 내부의 Switch 라이브러리가 v6 이후 버전부터는 Routes 로 변경됨.
 이에 따라 component 도 element 로 변경됨.
+
+useEffect 에서는 의존성 배열을 통해 필요한 함수만을 호출해야 함. ( 매개변수 값에 빈 배열을 전달하면 최초 렌더링 이후에만 적용됨.)
+
