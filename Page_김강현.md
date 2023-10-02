@@ -15,4 +15,4 @@ useEffect 에서는 의존성 배열을 통해 필요한 함수만을 호출해�
 
 useEffect, fetch 를 활용한 커스텀 훅을 만들 수 있음.
 
-react-router 패키지 내부의 useHistory 라이브러리가 v6 이후부터는 useNavigate 로 변경됨.
+react-router 패키지 내부의 useHistory 라이브러리가 v6 이후부터는 useNavigate 로 변경됨. => history.push(), history.goBack() 등이 navigate() 로 변경됨. 
