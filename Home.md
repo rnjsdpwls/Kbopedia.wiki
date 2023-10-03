@@ -5,3 +5,5 @@
 [김강현_진행현황](https://github.com/rnjsdpwls/Testgit23/wiki/%EA%B9%80%EA%B0%95%ED%98%84_%EC%A7%84%ED%96%89%ED%98%84%ED%99%A9)
 
 [송태진_진행현황](https://github.com/rnjsdpwls/Testgit23/wiki/%EC%86%A1%ED%83%9C%EC%A7%84_%EC%A7%84%ED%96%89%ED%98%84%ED%99%A9)
+
+[권예진_진행현황](https://github.com/rnjsdpwls/Testgit23/wiki/%EA%B6%8C%EC%98%88%EC%A7%84_%EC%A7%84%ED%96%89%ED%98%84%ED%99%A9)
