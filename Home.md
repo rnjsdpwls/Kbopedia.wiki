@@ -12,7 +12,7 @@
 
 ***
 
-### 팀월별 진행현황
+### 팀원별 진행현황
 
 [김해인_진행현황](https://github.com/rnjsdpwls/Testgit23/wiki/%EA%B9%80%ED%95%B4%EC%9D%B8_%EC%A7%84%ED%96%89%ED%98%84%ED%99%A9)
 
